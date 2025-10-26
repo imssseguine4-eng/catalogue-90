@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Wanderlust Weekly</title>
+    <meta name="description" content="Contactez l'équipe de Wanderlust Weekly. Nous sommes ravis d'entendre vos questions, suggestions et histoires de voyage.">
+    <meta name="keywords" content="contact, nous joindre, partenariat, questions">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1 class="logo"><a href="index.html">Wanderlust Weekly</a></h1>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="about.html">À Propos</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main>
+            <section class="page-content">
+                <h1>Contactez-nous</h1>
+                <p>Vous avez une question, une suggestion de destination, ou vous souhaitez simplement partager votre dernière aventure ? Nous adorons échanger avec notre communauté de voyageurs. Remplissez le formulaire ci-dessous et nous vous répondrons dès que possible.</p>
+
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Votre nom</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Votre Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Sujet</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit">Envoyer le Message</button>
+                </form>
+                
+                <p style="margin-top: 2rem; font-style: italic; font-size: 0.9rem;">Note : Ce formulaire est une démonstration pour ce site statique et n'enverra pas de message.</p>
+            </section>
+        </main>
+        
+        <aside>
+            <div class="widget">
+                <h3 class="widget-title">Informations</h3>
+                <p><strong>Email :</strong> contact@wanderlustweekly.com</p>
+                <p>Nous faisons de notre mieux pour répondre à tous les messages sous 48 heures.</p>
+            </div>
+             <div class="widget">
+                <h3 class="widget-title">Notre Mission</h3>
+                <p>Inspirer une curiosité sans fin et encourager des voyages plus conscients et respectueux.</p>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="site-footer">
+        <p>&copy; 2024 Wanderlust Weekly – Tous droits réservés</p>
+        <div class="footer-links">
+            <a href="index.html">Accueil</a> |
+            <a href="destinations.html">Destinations</a> |
+            <a href="about.html">À Propos</a> |
+            <a href="contact.html">Contact</a>
+        </div>
+    </footer>
+
+</body>
+</html>
